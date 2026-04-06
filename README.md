@@ -8,7 +8,7 @@ Demonstration Video with Commentary:
 Saloon Crawl is a 2D side-scrolling auto runner game made for mobile devices. Developed in Unity and coded in C# with a team of three people, including myself.
 The player takes control of a cowboy with the goal of getting as high of a score as possible whilst running through saloons and desert, whilst avoiding obstacles and enemies.
 This is done through movement with the character being able to run, jump, slide and kick objects out of his way.
-But he still has enemies to deal with. Not to worry, Luke is carrying a gun that he can use to shoot them or he can kick those previously mentioned objects into the enemies and kill them that way.
+But he still has enemies to deal with. Not to worry, the cowbow is carrying a gun that he can use to shoot them or he can kick those previously mentioned objects into the enemies and kill them that way.
 He also has coins to collect that will add to his score that run.
 
 
